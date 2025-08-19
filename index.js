@@ -15,7 +15,7 @@ const route = jsonServer.router("db.json")
 
 //6 implementing use 
 server.use(cors())
-server.use(middleware())
+server.use(middleware)
 server.use(route)
 
 //7.create a port
